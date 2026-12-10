@@ -1,36 +1,42 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Camino Planner
 
-## Getting Started
+Учебный проект на Next.js и React для планирования паломнического маршрута Camino de Santiago. Проект находится в разработке: это прототип, который будет постепенно дорабатываться.
 
-First, run the development server:
+## Что уже работает
+
+- Выбор одного из пяти маршрутов: Camino Francés, Camino Portugués Coastal, Camino Inglés, Camino Primitivo и Camino del Norte.
+- Настройка желаемой дистанции на день и автоматическое формирование этапов по маршруту с учётом промежуточных остановок.
+- Просмотр дистанции, набора и сброса высоты, а также отметка пройденных этапов и прогресса.
+- Предварительный расчёт бюджета по стоимости ночёвки, питания, дополнительных расходов и резерву.
+- Чеклист снаряжения с отметками вещей, оценкой веса и стоимости, а также добавлением пользовательских предметов.
+- Сохранение выбранного маршрута, прогресса, настроек бюджета и списка вещей в локальном хранилище браузера.
+
+Настройки и прогресс хранятся только в браузере пользователя. Аккаунтов и синхронизации между устройствами в проекте пока нет.
+
+## Запуск локально
+
+Требуется установленный Node.js и npm.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Откройте [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Другие команды
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build       # собрать приложение
+npm run start       # запустить production-сборку
+npm run lint        # проверить код ESLint
+npm run test:planner # запустить тесты планировщика этапов
+```
 
-## Learn More
+## Данные и ограничения
 
-To learn more about Next.js, take a look at the following resources:
+Расстояния и этапы зависят от подготовленных данных маршрутов. Алгоритм деления на дни — экспериментальная часть учебного проекта; расчёты бюджета и маршрута носят ориентировочный характер. Перед реальным путешествием сверяйте маршрут, доступность жилья и условия пути с актуальными источниками.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Статус проекта
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Проект не завершён. В дальнейшем планируется продолжать улучшение данных, алгоритма планирования и интерфейса. Предложения и замечания приветствуются.
