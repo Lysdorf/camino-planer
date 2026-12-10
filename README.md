@@ -1,42 +1,53 @@
 # Camino Planner
 
-Учебный проект на Next.js и React для планирования паломнического маршрута Camino de Santiago. Проект находится в разработке: это прототип, который будет постепенно дорабатываться.
+An educational project built with Next.js and React for planning a Camino de Santiago pilgrimage. The project is a work in progress and will continue to evolve.
 
-## Что уже работает
+## Current features
 
-- Выбор одного из пяти маршрутов: Camino Francés, Camino Portugués Coastal, Camino Inglés, Camino Primitivo и Camino del Norte.
-- Настройка желаемой дистанции на день и автоматическое формирование этапов по маршруту с учётом промежуточных остановок.
-- Просмотр дистанции, набора и сброса высоты, а также отметка пройденных этапов и прогресса.
-- Предварительный расчёт бюджета по стоимости ночёвки, питания, дополнительных расходов и резерву.
-- Чеклист снаряжения с отметками вещей, оценкой веса и стоимости, а также добавлением пользовательских предметов.
-- Сохранение выбранного маршрута, прогресса, настроек бюджета и списка вещей в локальном хранилище браузера.
+- Choose from five routes: Camino Francés, Camino Portugués Coastal, Camino Inglés, Camino Primitivo, and Camino del Norte.
+- Set a preferred daily distance and generate stages using route segments and intermediate stops.
+- View stage distance and elevation gain and loss, and track completed stages and route progress.
+- Estimate a trip budget based on accommodation, food, daily extras, and a reserve.
+- Use a packing checklist with item status, estimated weight and cost, and custom items.
+- Save the selected route, progress, budget settings, and packing list in the browser's local storage.
 
-Настройки и прогресс хранятся только в браузере пользователя. Аккаунтов и синхронизации между устройствами в проекте пока нет.
+Data is stored in the current browser. The project does not have user accounts or cross-device synchronization.
 
-## Запуск локально
+## Technology stack
 
-Требуется установленный Node.js и npm.
+- **Next.js 16** — App Router and application framework
+- **React 19** — user interface
+- **JavaScript (ES modules)** — application logic
+- **CSS Modules** — component styling
+- **Web Storage API (`localStorage`)** — browser-side persistence
+- **Node.js and npm** — runtime and package management
+- **ESLint 9** — code linting
+- **Node.js built-in test runner** — planner tests
+
+## Run locally
+
+Install Node.js and npm, then run:
 
 ```bash
 npm install
 npm run dev
 ```
 
-Откройте [http://localhost:3000](http://localhost:3000).
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-## Другие команды
+## Available commands
 
 ```bash
-npm run build       # собрать приложение
-npm run start       # запустить production-сборку
-npm run lint        # проверить код ESLint
-npm run test:planner # запустить тесты планировщика этапов
+npm run build        # Build the application
+npm run start        # Start the production build
+npm run lint         # Run ESLint
+npm run test:planner # Run route planner tests
 ```
 
-## Данные и ограничения
+## Data and limitations
 
-Расстояния и этапы зависят от подготовленных данных маршрутов. Алгоритм деления на дни — экспериментальная часть учебного проекта; расчёты бюджета и маршрута носят ориентировочный характер. Перед реальным путешествием сверяйте маршрут, доступность жилья и условия пути с актуальными источниками.
+Distances and stages depend on the route data included in the project. The daily stage planner is experimental, and route and budget calculations are estimates. Check current routes, accommodation availability, and trail conditions with up-to-date sources before travelling.
 
-## Статус проекта
+## Project status
 
-Проект не завершён. В дальнейшем планируется продолжать улучшение данных, алгоритма планирования и интерфейса. Предложения и замечания приветствуются.
+This project is not finished. Future work will continue to improve route data, the planning algorithm, and the user interface. Feedback and suggestions are welcome.
